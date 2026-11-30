@@ -117,7 +117,8 @@ const imagenes_CAC = [
     "MEDIA/roblox-moment/CAC-1-3.png",
     "MEDIA/roblox-moment/CAC-2-1.png",
     "MEDIA/roblox-moment/CAC-2-2.png",
-    "MEDIA/roblox-moment/CAC-2-3.png"
+    "MEDIA/roblox-moment/CAC-2-3.png",
+    "MEDIA/roblox-moment/CAC-2-4.png"
 ];
 
 document.querySelectorAll("#galeria-CAC").forEach((galeria) => {
@@ -131,11 +132,12 @@ document.querySelectorAll("#galeria-CAC").forEach((galeria) => {
     const textoPredeterminado = texto.innerHTML;
     const informacion_CAC = [
         null,
-        { fecha: "[] - 2026", texto: "Amo estar con ella, amo hacer match con ella, amo siempre hacer actividades con ella" },
-        { fecha: "[] - 2026", texto: "Jamás pensé q si llegamos a separarnos, mi vida estaría decayendo..." },
-        { fecha: "[] - 2026", texto: "Mi Youka hermosa... q preciosa se ve ahí..." },
-        { fecha: "[] - 2026", texto: "Siempre quise estar sentada alfrente suyo y jugar con ella <3" },
-        { fecha: "[] - 2026", texto: "Youka wonita y preciosa, q linda<br>carita tiene como para besarla" }
+        { fecha: "11 - 01 - 2026", texto: "Amo estar con ella, amo hacer match con ella, amo siempre hacer actividades con ella" },
+        { fecha: "11 - 01 - 2026", texto: "Jamás pensé q si llegamos a separarnos, mi vida estaría decayendo..." },
+        { fecha: "21 - 02 - 2026", texto: "Mi Youka hermosa... q preciosa se ve ahí..." },
+        { fecha: "21 - 02 - 2026", texto: "Siempre quise estar sentada alfrente suyo y jugar con ella <3" },
+        { fecha: "21 - 02 - 2026", texto: "Youka wonita y preciosa, q linda carita tiene como para besarla" },
+        { fecha: "21 - 02 - 2026", texto: "[Sus moment]<br>Youka.. q-que haces ahí" }
     ];
     let indiceActual = 0;
 
@@ -243,6 +245,55 @@ document.querySelectorAll("#galeria-BH").forEach((galeria) => {
         imagen.alt = `Imagen ${indiceActual + 1} de ${imagenes_BH.length}`;
 
         const informacion = informacion_BH[indiceActual];
+        fecha.textContent = informacion?.fecha ?? fechaPredeterminada;
+        texto.innerHTML = informacion?.texto ?? textoPredeterminado;
+    };
+
+    botonAnterior.addEventListener("click", () => {
+        mostrarImagen(indiceActual - 1);
+    });
+
+    botonSiguiente.addEventListener("click", () => {
+        mostrarImagen(indiceActual + 1);
+    });
+});
+
+
+
+
+
+
+// ╔═════════════════════════════════════════╗
+// ║ --------- Galería Otros Games --------- ║
+// ╚═════════════════════════════════════════╝
+const imagenes_OTH = [
+    "MEDIA/roblox-moment/OTH-1.png",
+    "MEDIA/roblox-moment/OTH-2.png"
+];
+
+document.querySelectorAll("#galeria-OTH").forEach((galeria) => {
+    const imagen = galeria.querySelector("#foto-enorme-OTH img");
+    const botonAnterior = galeria.querySelector("#boton-izquierdo-OTH");
+    const botonSiguiente = galeria.querySelector("#boton-derecho-OTH");
+    const contenedor = galeria.parentElement;
+    const fecha = contenedor.querySelector("#fecha-OTH h2");
+    const texto = contenedor.querySelector("#texto-OTH p");
+    const fechaPredeterminada = fecha.textContent;
+    const textoPredeterminado = texto.innerHTML;
+    const informacion_OTH = [
+        null,
+        { fecha: "07 - 03 - 2026", texto: "Este game no se si es Livetopia pero... pero se q ahí vi a mi polola vestirse de novia <3" },
+    ];
+    let indiceActual = 0;
+
+    ajustarImagenRobloxAlContenedor(imagen);
+
+    const mostrarImagen = (indice) => {
+        indiceActual = (indice + imagenes_OTH.length) % imagenes_OTH.length;
+        imagen.src = imagenes_OTH[indiceActual];
+        imagen.alt = `Imagen ${indiceActual + 1} de ${imagenes_OTH.length}`;
+
+        const informacion = informacion_OTH[indiceActual];
         fecha.textContent = informacion?.fecha ?? fechaPredeterminada;
         texto.innerHTML = informacion?.texto ?? textoPredeterminado;
     };

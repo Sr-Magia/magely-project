@@ -140,6 +140,7 @@ main{
     border-radius: 10px;
     position: sticky;
     top: 5px;
+    z-index: 1;
 }
 #barra-de-recuerdos{
     list-style: none;
@@ -158,6 +159,8 @@ main{
         margin: 0 2px;
         padding: 10px 0;
         transition: 0.2s ease-in-out;
+        display: flex;
+        justify-content: center;
     }
 
     li:hover{

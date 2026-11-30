@@ -37,3 +37,23 @@
     vertical-align: middle;
     color: white;
 }
+
+
+@media (max-width: 768px){
+    .roblox-icon{
+        width: 30px;
+        height: 30px;
+    }
+    .mc-icon{
+        width: 30px;
+        height: 30px;
+    }
+    .amogus-icon{
+        width: 30px;
+        height: 30px;
+    }
+    .bs-icon{
+        width: 30px;
+        height: 30px;
+    }
+}
