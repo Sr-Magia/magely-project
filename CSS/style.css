@@ -132,6 +132,44 @@ main{
 ║ --------------- Galería --------------- ║
 ╚═════════════════════════════════════════╝
 */
+#fondo-barra-recuerdos{
+    background-color: rgba(255, 0, 0, 0.5);
+    color: var(--texto-claro);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    position: sticky;
+    top: 5px;
+}
+#barra-de-recuerdos{
+    list-style: none;
+    display: flex;
+    font-size: 35px;
+    font-weight: 500;
+    justify-content: space-around;
+    margin: 5px;
+    padding: 0;
+    transition: 0.3s ease-in-out;
+
+    li{
+        width: 100%;
+        text-align: center;
+        border-radius: 7px;
+        margin: 0 2px;
+        padding: 10px 0;
+        transition: 0.2s ease-in-out;
+    }
+
+    li:hover{
+        background-color: rgba(51, 0, 80, 0.75);
+        
+    }
+}
+.seleccion{
+    background-color: rgba(51, 0, 80, 0.75);
+}
+
+
 #contenedor-menu{
     display: flex;
     flex-direction: column;
@@ -247,8 +285,8 @@ main{
     align-items: center;
 }
 .foto-enorme{
-    width: 740px;
-    height: 575px;
+    width: 682px;
+    height: 530px;
     border: 5px outset;
     display: flex;
     background-color: rgb(73, 0, 73);
@@ -278,13 +316,13 @@ main{
 }
 
 .caja-info{
-    width: 740px;
+    width: 682px;
     text-align: center;
     padding: 15px 0;
     color: white;
     
     p{
-        margin: 2px;
+        margin: 2px 5px;
     }
 }
 #info-RB{
@@ -292,8 +330,14 @@ main{
     border-left: 5px outset;
     border-right: 5px outset;
     border-bottom: 5px outset;
+    height: 150px;
 }
-
+.grupo-texto{
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
 /*
 ╔═════════════════════════════════════════╗
@@ -363,5 +407,8 @@ main{
         border-right: 3px outset;
         border-bottom: 3px outset;
         width: 270px;
+    }
+    .grupo-texto{
+        height: 155px;
     }
 }
