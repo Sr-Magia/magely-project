@@ -13,6 +13,7 @@
     --color-1-T: rgba(210, 175, 255, 0.8);
     --color-2-T: rgba(100, 37, 173, 0.8);
     --color-3-T: rgba(145, 0, 145, 0.8);
+    --color-4-T: rgba(58, 0, 89, 0.8);
 
     --color-boton: rgb(45, 0, 82);
     --color-boton-rastro: rgb(100, 35, 153);
@@ -32,8 +33,11 @@ body{
     font-family: Kanit;
 }
 
+#cuerpo-inicio{
+    background-image: url(../MEDIA/magely-fondo-inicio.png);
+}
 #cuerpo-1{
-    background-image: url(../MEDIA/magely-inicio.png);
+    background-image: url(../MEDIA/magely-carta.png);
 }
 #cuerpo-2{
     background-image: url(../MEDIA/magely-fondo-pc.png);
@@ -61,6 +65,10 @@ h3{
 p, ul{
     font-size: 20px;
 }
+button{
+    font-family: Kanit;
+    cursor: pointer;
+}
 
 
 /*
@@ -71,6 +79,27 @@ p, ul{
 /*
 ╔═════════════════════════════════════════╗
 ║ ---------------- Index ---------------- ║
+╚═════════════════════════════════════════╝
+*/
+#contenido-inicio{
+    display: flex;
+    flex-direction: column;
+}
+#dedicacion-inicio{
+    text-align: center;
+}
+#boton-entrada{
+    background-color: var(--color-boton);
+    color: white;
+    padding: 15px 60px;
+    font-size: 30px;
+    border-radius: 12px;
+}
+
+
+/*
+╔═════════════════════════════════════════╗
+║ ---------------- Carta ---------------- ║
 ╚═════════════════════════════════════════╝
 */
 header{
@@ -170,6 +199,22 @@ main{
 }
 .seleccion{
     background-color: rgba(51, 0, 80, 0.75);
+}
+
+
+#cartas-dedicadas{
+    background-color: var(--color-4-T);
+    margin-bottom: 10px;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+#carta-1{
+    background-color: var(--color-titulo);
+    color: var(--texto-claro);
+    font-size: 25px;
+    border-radius: 6px;
+    padding: 5px 10px;
 }
 
 
@@ -333,7 +378,10 @@ main{
     border-left: 5px outset;
     border-right: 5px outset;
     border-bottom: 5px outset;
-    height: 150px;
+    height: 165px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
 }
 .grupo-texto{
     height: 75px;

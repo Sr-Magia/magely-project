@@ -64,7 +64,12 @@ const imagenes_GAG = [
     "MEDIA/roblox-moment/GAG-2.png",
     "MEDIA/roblox-moment/GAG-3.png",
     "MEDIA/roblox-moment/GAG-4.png",
-    "MEDIA/roblox-moment/GAG-5.png"
+    "MEDIA/roblox-moment/GAG-5.png",
+    "MEDIA/roblox-moment/GAG-6.png",
+    "MEDIA/roblox-moment/GAG-7.png",
+    "MEDIA/roblox-moment/GAG-8.png",
+    "MEDIA/roblox-moment/GAG-9.png",
+    "MEDIA/roblox-moment/GAG-10.png"
 ];
 
 document.querySelectorAll("#galeria-GAG").forEach((galeria) => {
@@ -78,10 +83,15 @@ document.querySelectorAll("#galeria-GAG").forEach((galeria) => {
     const textoPredeterminado = texto.innerHTML;
     const informacion_GAG = [
         null,
+        { fecha: "13 - 06 - 2026", texto: "Chinchillaaaas, ijkdjaiosdj amoo" },
         { fecha: "14 - 06 - 2026", texto: "Nosotros con nuestras pets q nos corresponde :3<br>Youka con su murcielaguito<br>Magia con su kitsune" },
         { fecha: "15 - 06 - 2026", texto: "He esperado un buen rato para q ella esté aqui y finalmente vino a por mi... <3" },
         { fecha: "21 - 10 - 2026", texto: "El garden d mi Yuki lleno de murcielagos enormes :D" },
         { fecha: "21 - 10 - 2026", texto: "Volvimos a estar juntos en el Roblo despues de un buen tiempo..." },
+        { fecha: "14 - 11 - 2026", texto: "Somos murciélagos!! :D" },
+        { fecha: "14 - 11 - 2026", texto: "Q wonito es estar con mi niña linda, la adoro tanto" },
+        { fecha: "14 - 11 - 2026", texto: "Veo q quería esconderse, pero no contaba q estaría en lo alto de la Heart Blossom jmjmj" },
+        { fecha: "14 - 11 - 2026", texto: "De todos modos logré subir y fuí a por ella :3" }
     ];
     let indiceActual = 0;
 
@@ -170,7 +180,11 @@ document.querySelectorAll("#galeria-CAC").forEach((galeria) => {
 const imagenes_BAB = [
     "MEDIA/roblox-moment/BAB-1.png",
     "MEDIA/roblox-moment/BAB-2.png",
-    "MEDIA/roblox-moment/BAB-3.png"
+    "MEDIA/roblox-moment/BAB-3.png",
+    "MEDIA/roblox-moment/BAB-4.png",
+    "MEDIA/roblox-moment/BAB-5.png",
+    "MEDIA/roblox-moment/BAB-6.png",
+    "MEDIA/roblox-moment/BAB-7.png"
 ];
 
 document.querySelectorAll("#galeria-BAB").forEach((galeria) => {
@@ -184,8 +198,12 @@ document.querySelectorAll("#galeria-BAB").forEach((galeria) => {
     const textoPredeterminado = texto.innerHTML;
     const informacion_BAB = [
         null,
+        { fecha: "05 - 04 - 2026", texto: "Amo q tes sentada en mis piernas <3, se siente muy cómodo" },
+        { fecha: "05 - 04 - 2026", texto: "Y es mejor cuando me das un lindo beso en tus labios mientras tas en mis piernas jsjs" },
         { fecha: "08 - 04 - 2026", texto: "Cambió d color a un rosita pero se ve muy linda<br>Ojala pudiera mimir con ella irl..." },
         { fecha: "08 - 04 - 2026", texto: "jkjsskj ayy q cute se ve del como apenas alcanza la mesita :3" },
+        { fecha: "24 - 04 - 2026", texto: "Como sería de nosotros al momento q estemos juntitos en un lugarcito bajo la lluvia y con un tono ligeramente oscuro..." },
+        { fecha: "16 - 11 - 2026", texto: "Directo en la casa de mi dueña... y se ve hermosoo! ;3" }
     ];
     let indiceActual = 0;
 
